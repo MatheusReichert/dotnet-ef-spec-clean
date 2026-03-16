@@ -1,0 +1,23 @@
+[
+  {
+    "label": "build",
+    "command": "dotnet build",
+    "args": ["src/MyApp.Api/MyApp.Api.csproj"],
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "run api",
+    "command": "dotnet run",
+    "args": ["--project", "src/MyApp.Api/MyApp.Api.csproj"],
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "run tests",
+    "command": "dotnet test",
+    "args": ["tests/MyApp.Tests/MyApp.Tests.csproj", "--logger", "console;verbosity=detailed"],
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]
